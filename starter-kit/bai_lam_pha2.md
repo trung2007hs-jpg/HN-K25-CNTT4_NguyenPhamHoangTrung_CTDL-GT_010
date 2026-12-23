@@ -1,9 +1,9 @@
 # BÀI LÀM PHA 2 – HACKATHON 01
 
 - **Mã đề:** 10
-- **Họ tên:**
-- **Lớp:**
-- **Link repository:**
+- **Họ tên: Nguyễn Phạm Hoàng Trung**
+- **Lớp: CNTT4**
+- **Link repository: https://share.gemini.google/zEjFkLNu3dxp**
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**
 - **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
 
