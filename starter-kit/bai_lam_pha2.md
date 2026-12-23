@@ -3,8 +3,8 @@
 - **Mã đề:** 10
 - **Họ tên: Nguyễn Phạm Hoàng Trung**
 - **Lớp: CNTT4**
-- **Link repository: https://share.gemini.google/zEjFkLNu3dxp**
-- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**
+- **Link repository: [https://share.gemini.google/zEjFkLNu3dxp](https://github.com/trung2007hs-jpg/HN-K25-CNTT4_NguyenPhamHoangTrung_CTDL-GT_010.git)https://share.gemini.google/zEjFkLNu3dx**
+- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini): https://share.gemini.google/zEjFkLNu3dxp**
 - **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
 
 ## 4.6. Máy rời hàng chờ
